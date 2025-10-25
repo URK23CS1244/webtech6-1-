@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Calculator App</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <h1>Budget Calculator App</h1>
+
+  <div class="container">
+    <p>Enter Amount that you want to Manage</p>
+    <input type="number" id="amount" placeholder="Enter Amount" value="15000"><br><br>
+
+    <p>How would you like to divide your money?</p>
+    Room Rent(%) <input type="number" id="rent" value="35">
+    Accessories(%) <input type="number" id="accessories" value="15">
+    Emergency(%) <input type="number" id="emergency" value="20">
+    Saving(%) <input type="number" id="saving" value="30"><br>
+
+    <button id="calculate">Evaluate My Money</button>
+
+    <div id="results">
+      <div class="result-box rent">Room Rent<br>Rs.<span id="rentValue">0.00</span></div>
+      <div class="result-box accessories">Accessories<br>Rs.<span id="accessoriesValue">0.00</span></div>
+      <div class="result-box emergency">Emergency<br>Rs.<span id="emergencyValue">0.00</span></div>
+      <div class="result-box saving">Saving<br>Rs.<span id="savingValue">0.00</span></div>
+    </div>
+  </div>
+
+</body>
+</html>
